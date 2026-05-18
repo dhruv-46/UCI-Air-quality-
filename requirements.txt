@@ -1,0 +1,9 @@
+# Core Kafka clients
+kafka-python==2.0.2
+faust-streaming @ git+https://github.com/faust-streaming/faust.git@master
+
+# ML
+scikit-learn==1.4.2
+joblib==1.4.2
+numpy==1.26.4
+pandas==2.2.2
