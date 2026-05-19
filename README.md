@@ -176,7 +176,7 @@ Then uncomment the `broker_credentials` / `security_protocol` blocks in each scr
 
 ## Video Demo
 
-> [Link to be added after recording — YouTube unlisted / Google Drive]
+> https://drive.google.com/file/d/1XE8NqIbPU70edqnB47gH0Y3AooLIGU4a/view?usp=drive_link
 
 The video shows all three terminals open side-by-side:
 1. Consumer printing live predictions
